@@ -131,3 +131,10 @@ CREATE TABLE students (
     additional_info JSON
 );
 ```
+
+### Basic Terminology
+CREATE -> Create a new table
+INSERT -> Data entry while the table exist.
+UPDATE -> Change the existing data while the table is exist.
+DELETE -> table exit, data exit, delete the existing data.
+DROP   -> Delete table.
