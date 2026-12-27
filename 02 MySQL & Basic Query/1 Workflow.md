@@ -6,7 +6,7 @@
 
 - 2.3: Install MySQL and Setup
 
-- 2.4: Data Types 
+- 2.4: MySQL Data Types 
 
 - 2.5: CREATE and DROP Database
 
