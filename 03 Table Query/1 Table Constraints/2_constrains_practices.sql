@@ -8,7 +8,7 @@ CREATE Table person
     Name VARCHAR(30),
     Email VARCHAR(50),
     Address VARCHAR(60)
-)
+);
 
 
 -- Way 2 CREATE Table with Constraints
@@ -19,7 +19,7 @@ CREATE Table Person
     Email VARCHAR(50) UNIQUE,
     Address VARCHAR(60),
     Age INT CHECK(Age>18)
-)
+);
 
 -- Way 3: CREATE Table with Constraints
 CREATE TABLE Employee
@@ -33,10 +33,10 @@ CREATE TABLE Employee
     PRIMARY KEY(Roll),
     UNIQUE(Email),
     CHECK(Age >= 18)
-)
+);
 
 -- show tables
-show tables
+show tables;
 
 -- Way 3: CREATE Table with Constraints
 CREATE TABLE Employee1
@@ -50,7 +50,7 @@ CREATE TABLE Employee1
     Constraint pk_rule PRIMARY KEY(Roll),
     Constraint unique_rule UNIQUE(Email),
     Constraint checking_age CHECK(Age >= 18)
-)
+);
 
 -- Way 4: CREATE TABLE with constraints 
 CREATE TABLE Library
@@ -62,4 +62,4 @@ CREATE TABLE Library
 
     -- set foreign key
     FOREIGN KEY(Roll) REFERENCES Employee1(Roll)
-)
+);
