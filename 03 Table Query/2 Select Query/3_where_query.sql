@@ -41,7 +41,18 @@ SELECT *
 FROM employees
 
 
--- 6. use where clause
+/*
+    WHERE QUERY USE:
+    show the Name of employees table that have Salary is greater than 30000 
+*/
 SELECT Name
+FROM employees
+WHERE (Salary>30000)
+
+/*
+    WHERE QUERY USE:
+    show the all information of employees table that have Salary is greater than 30000 
+*/
+SELECT *
 FROM employees
 WHERE (Salary>30000)
