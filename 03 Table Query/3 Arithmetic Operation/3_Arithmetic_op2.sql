@@ -26,3 +26,14 @@ WHERE Roll = 1
 -- Calculate the total Marks of all student
 SELECT CSE_Marks + Math_Marks
 FROM Marks
+
+
+-- Arithmetic in WHERE: employees earning above average threshold
+SELECT first_name, salary
+FROM employees
+WHERE salary * 12 > 900000;        -- annual salary over 900k
+
+-- Find employees with ODD emp_ids (useful for sampling/testing!)
+SELECT emp_id, first_name
+FROM employees
+WHERE emp_id % 2 = 1;
