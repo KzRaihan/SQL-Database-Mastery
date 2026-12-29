@@ -65,3 +65,33 @@ Pattern Cheat Sheet:
     SELECT student_name AS name
     FROM students
 ```
+
+### Summary of Module 03
+
+```bash
+
+┌──────────────────────────────────────────────────────────────────┐
+│          TABLE QUERIES — BEST PRACTICES SUMMARY                  │
+│                                                                  │
+│  CONSTRAINTS:                                                    │
+│   - Use named table-level constraints for complex rules          │
+│   - CHECK constraints enforce business rules at the DB level     │
+│   - Composite PKs require table-level definition                 │
+│   - ALTER TABLE to add/drop constraints post-creation            │
+│                                                                  │
+│  SELECT & CALCULATIONS:                                          │
+│  -  Name explicit columns; avoid SELECT * in production          │
+│  -  Memorize execution order: FROM→WHERE→SELECT→ORDER BY→LIMIT   │
+│  -  Remember: any arithmetic with NULL returns NULL              │
+│  -  Never compare with = NULL; use IS NULL / IS NOT NULL         │
+│                                                                  │
+│  FILTERING & SORTING:                                            │
+│   - Always use parentheses when mixing AND / OR                  │
+│   - Replace OR-chains with IN () for readability                 │
+│   - Beware: NOT IN + NULL in list = empty result                 │
+│   - LIKE 'text%' uses indexes; LIKE '%text' forces full scan     │
+│   - LIMIT + OFFSET for pagination; ORDER BY required for paging  │
+│   - Alias columns with AS for readable, self-documenting output  │
+└──────────────────────────────────────────────────────────────────┘
+
+```
