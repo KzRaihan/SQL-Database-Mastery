@@ -44,3 +44,10 @@ SELECT first_name, salary
 FROM employees
 ORDER BY salary DESC
 LIMIT 3 , 3; 
+
+-- Example 3.2: after the 6 row then only see the 2 records
+-- Syntax: LIMIT Skip number, see number
+-- Syntax: LIMIT OFFSET_Number, LIMIT_Number;
+SELECT *
+FROM employees
+LIMIT 6,2;
