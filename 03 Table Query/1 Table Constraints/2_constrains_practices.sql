@@ -1,3 +1,7 @@
+/*
+  - How Many Ways to Define Constraints
+*/
+
 CREATE DATABASE IF NOT EXISTS KzRaihan;
 USE KzRaihan;
 

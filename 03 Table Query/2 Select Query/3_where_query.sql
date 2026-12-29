@@ -10,11 +10,11 @@ USE KzDB;
 
 
 -- 3. Create a TABLE
-CREATE TABLE Hello(
-    Id CHAR(5),
-    Name VARCHAR(20),
-    age INT
-);
+-- CREATE TABLE Hello(
+--     Id CHAR(5),
+--     Name VARCHAR(20),
+--     age INT
+-- );
 
 DROP TABLE Hello;
 

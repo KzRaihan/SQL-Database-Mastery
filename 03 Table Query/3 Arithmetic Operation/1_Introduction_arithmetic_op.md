@@ -16,9 +16,11 @@ Operator	Operation	            Example
 
 
 ### Basic Syntax:
+```bash
 SELECT (Arithmetic Operations)
 FROM (Table name)
 WHERE (Condition)
+```
 
 
 
