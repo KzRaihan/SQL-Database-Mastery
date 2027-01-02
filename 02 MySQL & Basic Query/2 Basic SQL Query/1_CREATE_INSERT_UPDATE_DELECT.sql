@@ -68,7 +68,7 @@ SET SQL_SAFE_UPDATES = 1;
 /* 
 	Step 8: Delete the data (values) in Student table. 
     value field 
-	Roll: 2 
+		- Roll: 2 
 */
 
 -- OFF (0) the safe mode
