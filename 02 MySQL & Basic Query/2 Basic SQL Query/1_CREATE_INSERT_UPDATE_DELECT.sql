@@ -74,12 +74,12 @@ SET SQL_SAFE_UPDATES = 1;
 -- OFF (0) the safe mode
 SET SQL_SAFE_UPDATES = 0;
 
--- Delect specific data
+-- Delete specific data
 DELETE From Student
 	WHERE Roll= 2;
 
 
--- Delect all entry inside table
+-- Delete all entry inside table
 DELETE FROM Student;
 
 -- ON (1) the safe mode
